@@ -7,7 +7,9 @@ The contents:
 - model code
 - data analysis code
 
-** All the model functionality is in one file: ELife_5p2.ipynb 
+** All the model functionality is in one file: ELife_5p3.ipynb 
+
+The file has been updated with improved annotations on 12/29/2025
 
 This code allows users to run the model and visualize the data, including making movies.
 New model instances can be evolved.
